@@ -92,7 +92,7 @@ export const HERO_SLIDES: HeroSlide[] = [
         id: "crimson",
         label: "قرمز کریمسون",
         accentHex: "#E52421",
-        image: "/images/hero/jumpman-red.webp",
+        image: "/jordan-club-demo/images/hero/jumpman-red.webp",
         price: 12800000,
         tag: "PF",
       },
@@ -100,7 +100,7 @@ export const HERO_SLIDES: HeroSlide[] = [
         id: "purple",
         label: "بنفش رویال",
         accentHex: "#8B3DFF",
-        image: "/images/hero/jumpman-purple.webp",
+        image: "/jordan-club-demo/images/hero/jumpman-purple.webp",
         price: 13200000,
         tag: "LIMITED",
       },
@@ -108,7 +108,7 @@ export const HERO_SLIDES: HeroSlide[] = [
         id: "emerald",
         label: "سبز زمردی",
         accentHex: "#10B981",
-        image: "/images/hero/jumpman-green.webp",
+        image: "/jordan-club-demo/images/hero/jumpman-green.webp",
         price: 13500000,
         tag: "EDITION",
       },
@@ -116,7 +116,7 @@ export const HERO_SLIDES: HeroSlide[] = [
         id: "burgundy",
         label: "زرشکی تیره",
         accentHex: "#9F1239",
-        image: "/images/hero/jumpman-burgundy.webp",
+        image: "/jordan-club-demo/images/hero/jumpman-burgundy.webp",
         price: 13900000,
         tag: "EXCLUSIVE",
       },
@@ -133,7 +133,7 @@ export const PRODUCTS: Product[] = [
     category: "men",
     price: 14900000,
     isExclusive: true,
-    image: "/images/men/men-1.webp",
+    image: "/jordan-club-demo/images/men/men-1.webp",
     sizes: [40, 41, 42, 43, 44, 45],
     colors: [
       { name: "قرمز / سفید", hex: "#E11D48" },
@@ -152,7 +152,7 @@ export const PRODUCTS: Product[] = [
     price: 13400000,
     originalPrice: 15800000,
     isOnSale: true,
-    image: "/images/men/men-2.webp",
+    image: "/jordan-club-demo/images/men/men-2.webp",
     sizes: [40, 41, 42, 43, 44],
     colors: [
       { name: "مشکی / قرمز", hex: "#DC2626" },
@@ -170,7 +170,7 @@ export const PRODUCTS: Product[] = [
     category: "men",
     price: 16200000,
     isExclusive: true,
-    image: "/images/men/men-3.webp",
+    image: "/jordan-club-demo/images/men/men-3.webp",
     sizes: [41, 42, 43, 44, 45],
     colors: [
       { name: "مشکی ورنی / سفید", hex: "#18181B" },
@@ -187,7 +187,7 @@ export const PRODUCTS: Product[] = [
     englishName: "AIR JORDAN 3 WHITE CEMENT",
     category: "men",
     price: 12900000,
-    image: "/images/men/men-4.webp",
+    image: "/jordan-club-demo/images/men/men-4.webp",
     sizes: [40, 41, 42, 43, 44],
     colors: [
       { name: "سفید / طوسی", hex: "#E5E5E5" },
@@ -206,7 +206,7 @@ export const PRODUCTS: Product[] = [
     price: 11800000,
     originalPrice: 14200000,
     isOnSale: true,
-    image: "/images/men/men-5.webp",
+    image: "/jordan-club-demo/images/men/men-5.webp",
     sizes: [40, 42, 43, 44, 45],
     colors: [
       { name: "مشکی / نئون قرمز", hex: "#F43F5E" },
@@ -223,7 +223,7 @@ export const PRODUCTS: Product[] = [
     englishName: "JORDAN LUKA 3 MIDNIGHT",
     category: "men",
     price: 10900000,
-    image: "/images/men/men-6.webp",
+    image: "/jordan-club-demo/images/men/men-6.webp",
     sizes: [40, 41, 42, 43, 44],
     colors: [
       { name: "سرمه‌ای شب", hex: "#3B82F6" },
@@ -244,7 +244,7 @@ export const PRODUCTS: Product[] = [
     price: 8900000,
     originalPrice: 10500000,
     isOnSale: true,
-    image: "/images/women/women-1.webp",
+    image: "/jordan-club-demo/images/women/women-1.webp",
     sizes: [36, 37, 38, 39, 40, 41],
     colors: [
       { name: "سفید / مشکی", hex: "#FFFFFF" },
@@ -262,7 +262,7 @@ export const PRODUCTS: Product[] = [
     category: "women",
     price: 12400000,
     isExclusive: true,
-    image: "/images/women/women-2.webp",
+    image: "/jordan-club-demo/images/women/women-2.webp",
     sizes: [36, 37, 38, 39, 40],
     colors: [
       { name: "آبی کاربنی / سفید", hex: "#38BDF8" },
@@ -279,7 +279,7 @@ export const PRODUCTS: Product[] = [
     englishName: "AIR JORDAN 4 RETRO SEAFOAM",
     category: "women",
     price: 13200000,
-    image: "/images/women/women-3.webp",
+    image: "/jordan-club-demo/images/women/women-3.webp",
     sizes: [37, 38, 39, 40, 41],
     colors: [
       { name: "سبز پاستلی / سفید", hex: "#6EE7B7" },
@@ -298,7 +298,7 @@ export const PRODUCTS: Product[] = [
     price: 9600000,
     originalPrice: 11200000,
     isOnSale: true,
-    image: "/images/women/women-4.webp",
+    image: "/jordan-club-demo/images/women/women-4.webp",
     sizes: [36, 37, 38, 39, 40],
     colors: [
       { name: "صورتی دودی", hex: "#F472B6" },
@@ -315,7 +315,7 @@ export const PRODUCTS: Product[] = [
     englishName: "AIR JORDAN 11 LOW PURE VIOLET",
     category: "women",
     price: 12100000,
-    image: "/images/women/women-5.webp",
+    image: "/jordan-club-demo/images/women/women-5.webp",
     sizes: [36, 37, 38, 39, 40],
     colors: [
       { name: "یاسی ورنی / سفید", hex: "#C084FC" },
@@ -332,7 +332,7 @@ export const PRODUCTS: Product[] = [
     englishName: "JORDAN STADIUM 90 SAIL",
     category: "women",
     price: 9200000,
-    image: "/images/women/women-6.webp",
+    image: "/jordan-club-demo/images/women/women-6.webp",
     sizes: [36, 37, 38, 39, 40, 41],
     colors: [
       { name: "کرم / مشکی", hex: "#E7E5E4" },
@@ -353,7 +353,7 @@ export const PRODUCTS: Product[] = [
     price: 5400000,
     originalPrice: 6400000,
     isOnSale: true,
-    image: "/images/kids/kids-1.webp",
+    image: "/jordan-club-demo/images/kids/kids-1.webp",
     sizes: [28, 30, 31, 32, 33, 34, 35],
     colors: [
       { name: "قرمز / مشکی", hex: "#EF4444" },
@@ -371,7 +371,7 @@ export const PRODUCTS: Product[] = [
     category: "kids",
     price: 7200000,
     isExclusive: true,
-    image: "/images/kids/kids-2.webp",
+    image: "/jordan-club-demo/images/kids/kids-2.webp",
     sizes: [30, 31, 32, 33, 34, 35],
     colors: [
       { name: "مشکی / زرد تیره", hex: "#FACC15" },
@@ -388,7 +388,7 @@ export const PRODUCTS: Product[] = [
     englishName: "AIR JORDAN 1 LOW ALT SKY BLUE",
     category: "kids",
     price: 4900000,
-    image: "/images/kids/kids-3.webp",
+    image: "/jordan-club-demo/images/kids/kids-3.webp",
     sizes: [26, 27, 28, 29, 30, 31],
     colors: [
       { name: "آبی آسمانی / سفید", hex: "#60A5FA" },
@@ -407,7 +407,7 @@ export const PRODUCTS: Product[] = [
     price: 5800000,
     originalPrice: 6900000,
     isOnSale: true,
-    image: "/images/kids/kids-4.webp",
+    image: "/jordan-club-demo/images/kids/kids-4.webp",
     sizes: [31, 32, 33, 34, 35],
     colors: [
       { name: "مشکی / نقره‌ای", hex: "#A3A3A3" },
@@ -424,7 +424,7 @@ export const PRODUCTS: Product[] = [
     englishName: "AIR JORDAN 11 CMFT LOW JR",
     category: "kids",
     price: 6200000,
-    image: "/images/kids/kids-5.webp",
+    image: "/jordan-club-demo/images/kids/kids-5.webp",
     sizes: [29, 30, 31, 32, 33, 34],
     colors: [
       { name: "سفید / مشکی", hex: "#FFFFFF" },
@@ -441,7 +441,7 @@ export const PRODUCTS: Product[] = [
     englishName: "JORDAN STAY LOYAL 3 MINI",
     category: "kids",
     price: 4800000,
-    image: "/images/kids/kids-6.webp",
+    image: "/jordan-club-demo/images/kids/kids-6.webp",
     sizes: [26, 27, 28, 29, 30, 31, 32],
     colors: [
       { name: "مشکی / طوسی", hex: "#71717A" },
